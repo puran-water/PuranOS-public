@@ -13,7 +13,7 @@ Selected tools from PuranOS are free to use with any MCP client. They return num
 | [qsdsan-engine-mcp](https://github.com/puran-water/qsdsan-engine-mcp) | Dynamic treatment-process simulation, job state and numerical time series. |
 | [watertap-engine-mcp](https://github.com/puran-water/watertap-engine-mcp) | Steady-state WaterTAP, IDAES and Pyomo flowsheets with solver diagnostics. |
 
-The current public releases of these six servers date from November 2026. Fixes made inside PuranOS since then are not yet in them. Each README gives the install command, client configuration, known issues and licence inventory.
+These six servers were last updated from PuranOS on December 18, 2026. Updates are exported from real project work after privacy, secret and rights checks. Each README gives the install command, client configuration, known issues and licence inventory.
 
 The servers run as local MCP stdio entrypoints. They install from public Git sources, including the small `puran-mcp-support` package hosted in the fluids repository. They are not published on PyPI. `v0.1.0` preserves the initial release. Each export records its PuranOS source commit in `.puran-mirror.json`, and privacy, secrets, rights and packaging checks run before any export. Installed tools change only when you reinstall or upgrade them. Pin both the server and support commits for repeatable results.
 

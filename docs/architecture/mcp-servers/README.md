@@ -24,6 +24,6 @@ The public intake connector in [the integration guide](../../integration/mcp.md)
 
 ## Source and releases
 
-The monorepo is the source of the released engineering servers. An export is rebuilt from it and checked for privacy, secrets, rights and package boundaries before publication. A failed check refuses the export without touching the internal change. Version tags are immutable. The current public releases date from November 2026.
+The monorepo is the source of the released engineering servers. An export is rebuilt from it and checked for privacy, secrets, rights and package boundaries before publication. A failed check refuses the export without touching the internal change. Version tags are immutable. The servers were last updated on December 18, 2026.
 
 [Workflows](../../workflows.md) · [Studio](../../studio.md) · [Specialists](../personas/README.md)

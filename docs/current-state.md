@@ -92,7 +92,7 @@ release needs a licensed engineer's decision and authorization.
 ## Public tools
 
 The six engine servers (fluids, heat transfer, water chemistry, corrosion, QSDsan, WaterTAP) are standalone releases
-whose current public versions date from November 2026. Fixes made in PuranOS since then are not yet in them. autocad-mcp drives AutoCAD LT 2024+, supports full AutoCAD (awaiting its first field run) and accepts contributions. See
+last updated from PuranOS on December 18, 2026. autocad-mcp drives AutoCAD LT 2024+, supports full AutoCAD (awaiting its first field run) and accepts contributions. See
 [public-tools.md](public-tools.md).
 
 ## Public versus private
