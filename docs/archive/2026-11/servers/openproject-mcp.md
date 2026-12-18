@@ -118,5 +118,5 @@ Without it, agents would either need brittle raw API wrappers in prompts or a mu
 
 ## Related Docs
 
-- [Agent Runtime Architecture](../architecture/agent-runtime/README.md)
+- [Agent Runtime Architecture](../../../architecture/agent-runtime/README.md)
 - [OpenProject Service Notes](../services/openproject.md)

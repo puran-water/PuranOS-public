@@ -88,7 +88,7 @@ A municipal-water tender pursuit calls `gis-mcp` along three reasoning arcs:
 These are explicitly not in the current server and are deferred to future plans:
 
 - **Sentinel-2 NDWI / NDTI / NDVI monthly time series** — would answer the upstream-mining-turbidity-in-rainy-season risk question that the current Tier-A permanence layer cannot. Element84 STAC + AWS open-data buckets are anonymous-read, so the OSS path stays viable when the work lands.
-- **Sentinel-1 SAR flood-extent mapping** — cloud-penetrating, useful for tropical-rainy-season inundation.
+- **Sentinel-1 SAR flood-extent mapping** — cloud-penetrating, useful for wet-season inundation.
 - **Earth Engine commercial license** — the OSS substitutes cover the highest-value subset of questions at zero license cost. Earth Engine would unlock more capability but is explicitly off the table today.
 
 ## Cross-Reference

@@ -28,4 +28,4 @@ Numerical convergence, conservation checks and software tests answer specific qu
 
 Configured operating evidence can support a process investigation. A discrepancy may indicate a measurement issue, an unsuitable parameter, a missing mechanism or a real process change. Engineers review the evidence before updating a shared model or a subsequent design.
 
-[Execution controls](../architecture/agent-runtime/README.md) · [Structured deliverables](../integration/deliverables.md)
+[Execution controls](../../../architecture/agent-runtime/README.md) · [Structured deliverables](../../../integration/deliverables.md)

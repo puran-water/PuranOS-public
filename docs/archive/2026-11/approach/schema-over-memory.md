@@ -1,6 +1,6 @@
 # The Primacy of Schema'd State
 
-> Reference essay retained from the earlier documentation. For the October 2026 implementation and access boundaries, see [current capability notes](../current-state.md). Historical counts, deployment examples and research claims here are not a live inventory.
+> Reference essay retained from the earlier documentation. For the October 2026 implementation and access boundaries, see [current capability notes](../../../current-state.md). Historical counts, deployment examples and research claims here are not a live inventory.
 
 ## Why this exists
 
@@ -384,5 +384,5 @@ the chunking strategy, and the contents of the store.
 ## Further reading
 
 - [Coordination Substrate](coordination-substrate.md) — how OpenProject serves as the shared board
-- [Ontology Layers](../architecture/ontology-layers/README.md) — detailed map of all three ontology sources
+- [Ontology Layers](../../../architecture/ontology-layers/README.md) — detailed map of all three ontology sources
 - [Schema Over Memory Research](../research/schema-over-memory.md) — detailed research evidence

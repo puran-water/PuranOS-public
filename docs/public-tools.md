@@ -1,30 +1,33 @@
 # Public engineering tools
 
-## Current standalone releases
+Selected tools from PuranOS are free to use with any MCP client. They return numbers and structured evidence; your agent writes the explanation.
 
-| Repository | Calculation scope |
+## Engineering calculation servers
+
+| Repository | Use it for |
 | --- | --- |
 | [fluids-mcp](https://github.com/puran-water/fluids-mcp) | Pipe flow, pipe and valve sizing, fluid properties and bounded sweeps. |
 | [heat-transfer-mcp](https://github.com/puran-water/heat-transfer-mcp) | Heat exchangers, air cooling, heat loss, insulation and thermal properties. |
 | [water-chemistry-mcp](https://github.com/puran-water/water-chemistry-mcp) | PHREEQC speciation, mixing, saturation and chemical-dosing screens. |
 | [corrosion-engineering-mcp](https://github.com/puran-water/corrosion-engineering-mcp) | Corrosion chemistry and model-specific screening with applicability limits. |
 | [qsdsan-engine-mcp](https://github.com/puran-water/qsdsan-engine-mcp) | Dynamic treatment-process simulation, job state and numerical time series. |
-| [watertap-engine-mcp](https://github.com/puran-water/watertap-engine-mcp) | Steady-state flowsheets using WaterTAP, IDAES and Pyomo with solver diagnostics. |
-The six servers provide local MCP stdio entrypoints. Installation uses public Git sources, including the narrow `puran-mcp-support` package hosted inside the fluids repository. Each README contains an installation command, client configuration, known issues and licence inventory. PyPI publication is not part of the current installation path.
+| [watertap-engine-mcp](https://github.com/puran-water/watertap-engine-mcp) | Steady-state WaterTAP, IDAES and Pyomo flowsheets with solver diagnostics. |
 
-`v0.1.0` preserves the initial release. The default branch receives scoped improvements from PuranOS through a one-way mirror. Its source commit is recorded in `.puran-mirror.json`. Privacy, secrets, rights and packaging checks can refuse an export. Installed tools update only when the user reinstalls or upgrades them; pin both the server and support commits for repeatability.
+The current public releases of these six servers date from November 2026. Fixes made inside PuranOS since then are not yet in them. Each README gives the install command, client configuration, known issues and licence inventory.
 
-Tools return calculations and structured evidence. The calling LLM interprets them and writes the explanation. The published packages do not include customer records, supplier pricing, internal project approvals or the complete proposal/BEP orchestration.
+The servers run as local MCP stdio entrypoints. They install from public Git sources, including the small `puran-mcp-support` package hosted in the fluids repository. They are not published on PyPI. `v0.1.0` preserves the initial release. Each export records its PuranOS source commit in `.puran-mirror.json`, and privacy, secrets, rights and packaging checks run before any export. Installed tools change only when you reinstall or upgrade them. Pin both the server and support commits for repeatable results.
+
+The packages do not include customer records, supplier pricing, internal project approvals or the proposal and front-end engineering workflows.
 
 ## Other public repositories
 
-- [autocad-mcp](https://github.com/puran-water/autocad-mcp): Windows AutoCAD LT automation and a separate headless DXF backend.
-- [freecad-mcp](https://github.com/puran-water/freecad-mcp): a FreeCAD integration fork; its add-on and runtime are required.
-- [pandid](https://github.com/puran-water/pandid): a process-drawing fork; stream labels are supplied data, not a mass-balance calculation.
+- [autocad-mcp](https://github.com/puran-water/autocad-mcp): AutoCAD and AutoCAD LT automation on Windows, plus a separate headless DXF backend. It accepts contributions.
+- [freecad-mcp](https://github.com/puran-water/freecad-mcp): a FreeCAD integration fork. It needs its add-on and runtime.
+- [pandid](https://github.com/puran-water/pandid): a process-drawing fork. Stream labels are supplied data, not a mass-balance calculation.
 - [quetzal](https://github.com/puran-water/quetzal): a FreeCAD workbench fork with its own installation and upstream requirements.
 - [docuseal-customizations](https://github.com/puran-water/docuseal-customizations): published source for the Docuseal customization, with its AGPL obligations.
-- [adm1-mcp](https://github.com/puran-water/adm1-mcp) and [mathcad-mcp](https://github.com/puran-water/mathcad-mcp): earlier integrations. They are not members of the six-server automatic mirror.
+- [adm1-mcp](https://github.com/puran-water/adm1-mcp) and [mathcad-mcp](https://github.com/puran-water/mathcad-mcp): earlier integrations, outside the six-server export.
 
-Archived repositories retain historical implementations. Candidate archives may gain documentation notices while staying archived; a candidate is not a new release. Follow the active server READMEs for current installation.
+Archived repositories keep historical implementations. A candidate archive may gain a documentation notice while it stays archived; that is not a new release. Follow the active server READMEs for current installation.
 
-[Built by Puran Water](https://puranwater.com/) · [Describe your engineering need](https://puranwater.com/contact/)
+[Built by Puran Water](https://puranwater.com/) · [Describe your engineering need](https://puranwater.com/#contact)

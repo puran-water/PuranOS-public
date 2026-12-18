@@ -1,12 +1,14 @@
 # Connect a customer’s LLM
 
+Your AI agent can ask us about a project directly. It can check fit, list the data we need and, after email confirmation, send us a brief.
+
 The public Puran Water MCP endpoint is:
 
 ```text
 https://intake.puranwater.com/mcp
 ```
 
-Transport: **Streamable HTTP**. Authentication: **none for public discovery tools**. Add it to a compatible MCP client; the website provides installation controls and client configuration examples at [Connect your LLM](https://revamp.puranwater-com.pages.dev/connect/).
+Transport: **Streamable HTTP**. Authentication: **none for public discovery tools**. Add it to a compatible MCP client; the website gives the install command and client configuration under [Ask us through your agent](https://puranwater.com/#mcp).
 
 For Claude Code:
 
@@ -34,10 +36,10 @@ The optional submission action is separate from read-only discovery. It must not
 
 The public server does not provide engineering simulations, project documents, private databases or plant-control access. It is not a proxy to the internal MCP fleet. Customer engineering access is separately scoped and authorized for the engagement.
 
-[Server metadata](https://revamp.puranwater-com.pages.dev/connect/server.json) is publisher-provided discovery information. Publication in the official MCP Registry remains pending.
+[Server metadata](https://puranwater.com/connect/server.json) is publisher-provided discovery information. Publication in the official MCP Registry remains pending.
 
 ## Verification
 
-Read-only live checks on October 19, 2026 verified tool discovery, resources, prompt retrieval and read-tool calls using current and legacy MCP clients. No brief was submitted and no email was sent by these checks. This verifies the public discovery connection, not the delivery of an optional submission.
+A read-only live check on December 18, 2026 verified tool discovery, resources and a read-tool call. No brief was submitted and no email was sent by these checks. This verifies the public discovery connection, not the delivery of an optional submission.
 
 [Deliverable integration](deliverables.md) · [OpenAI client setup](https://developers.openai.com/api/docs/guides/custom-mcp-server) · [Claude Code setup](https://code.claude.com/docs/en/mcp)

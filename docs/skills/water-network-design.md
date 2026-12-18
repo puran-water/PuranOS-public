@@ -97,4 +97,4 @@ The skill is deliberately strict about data quality. Two failure modes are non-n
 
 - `gis-mcp` — the spatial-reasoning surface; see `docs/servers/gis-mcp.md`
 - `hydraulic-mcp` — the network-hydraulics surface; see `docs/servers/hydraulic-mcp.md`
-- `engineering-engines.md` — the broader PuranOS perspective on first-class simulation infrastructure
+- `docs/archive/2026-11/approach/engineering-engines.md`: the archived November 2026 note on simulation infrastructure

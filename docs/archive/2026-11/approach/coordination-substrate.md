@@ -1,6 +1,6 @@
 # OpenProject as Coordination Substrate
 
-> Reference essay retained from the earlier documentation. For the October 2026 implementation and access boundaries, see [current capability notes](../current-state.md). Historical counts, deployment examples and research claims here are not a live inventory.
+> Reference essay retained from the earlier documentation. For the October 2026 implementation and access boundaries, see [current capability notes](../../../current-state.md). Historical counts, deployment examples and research claims here are not a live inventory.
 
 ## Why this exists
 
@@ -343,4 +343,4 @@ concerns it was built for.
 
 - [Schema Over Memory](schema-over-memory.md) — why schema'd state is the foundation
 - [Coordination and State Research](../research/coordination-and-state.md) — detailed research analysis
-- [Architecture Overview](../architecture/README.md) — how the hybrid state model is implemented
+- [Architecture Overview](../../../architecture/README.md) — how the hybrid state model is implemented

@@ -1,25 +1,24 @@
 # Execution, recovery and reproducibility
 
-> Current working-system guide: [proposal and BEP workflows](https://github.com/puran-water/PuranOS-public/blob/main/docs/workflows.md), [Studio](https://github.com/puran-water/PuranOS-public/blob/main/docs/studio.md), [specialist roles](https://github.com/puran-water/PuranOS-public/blob/main/docs/architecture/personas/README.md) and [public releases](https://github.com/puran-water/PuranOS-public/blob/main/docs/public-tools.md). Reference snapshots below retain their own scope and dates.
-
-
-PuranOS separates collaborative project state from execution state and engineering results. This allows a long-running task to retain its context without treating every conversation as a new source of truth.
+A long engineering task keeps its context and its evidence without treating each conversation as a new source of truth. PuranOS keeps collaborative task state, execution state and engineering results apart so that work can resume, be checked and be reproduced.
 
 ## Coordination and execution
 
-Project coordination is entity-scoped: the configured project system carries work packages, dependencies and human-visible context. Circle H2O uses its restricted ERPNext module surface; Puran Water follows its own assigned systems. OpenProject integrations remain part of the runtime where configured. The communication runtime routes work to configured specialists. PostgreSQL-backed execution records retain work items, attempts, state transitions and side-effect history. Hatchet supports durable and scheduled workflows where configured.
+Agent tasks run on an in-house board. Staff can also mention PuranOS in Microsoft Teams, and a specialist agent does the work. Requests from anyone without authority go to the principals as approve or decline cards. A portfolio company keeps its own systems, and a named person approves each record an agent drafts there.
 
-Deduplication and recovery behavior belong to the particular workflow. A durable queue does not guarantee that every external action is safe to repeat. A mutation with an uncertain result needs an explicit recovery path.
+The communication runtime routes work to the configured specialist. PostgreSQL-backed execution records keep work items, attempts, state transitions and side-effect history. Durable and scheduled workflows run where they are configured.
+
+Each workflow owns its deduplication and recovery behavior. A durable queue does not make every external action safe to repeat. A mutation with an uncertain result needs an explicit recovery path.
 
 ## Calculation runner
 
-The shared engineering calculation runner retains attempt information and stage artifacts. It can resume verified work, while changes to relevant inputs require replay rather than silently reusing an obsolete result. A stage that may already have persisted engineering state needs its defined recovery behavior.
+The shared calculation runner keeps attempt information and stage artifacts. It resumes verified work. A change to a relevant input forces a replay instead of reusing an obsolete result. A stage that may already have stored engineering state has its own defined recovery behavior.
 
 ## Model code pins
 
-Engineering sizing series can pin reached model code to a recorded source revision. The implementation checks the code used by the calculation, including reached model/kernel code paths. Run receipts retain the relevant pin and execution context.
+An engineering sizing series can pin the model code it reached to a recorded source revision. The check covers the code the calculation actually used, including model and kernel paths. Run receipts keep the pin and the execution context.
 
-Runtime library versions are recorded and changes are reported. This is a warning about reproducibility, not a claim that dependency drift is universally blocked. Older series may acquire their library baseline only when first run through the newer receipt path; that earlier interval cannot be retrospectively verified.
+Runtime library versions are recorded and changes are reported. This warns about reproducibility; it does not block every dependency change. An older series gains its library baseline only when it first runs through the newer receipt path, and the interval before that cannot be verified after the fact.
 
 Fixed code alone does not prove an engineering result. Inputs, solver behavior, model configuration and applicability still matter.
 
@@ -27,6 +26,6 @@ Fixed code alone does not prove an engineering result. Inputs, solver behavior, 
 
 Task policy and server-side checks constrain actions where implemented. Persona text is not the only security boundary. Engineering preparation, software checks and release are separate steps.
 
-A reviewed correction enters shared tools, tests or instructions. An existing project adopts it through a new revision or an explicitly replayed calculation. This retains the distinction between what was originally calculated and what is known now.
+A reviewed correction enters shared tools, tests or instructions. An existing project adopts it through a new revision or an explicit replay. The record keeps what was calculated then apart from what is known now.
 
-[Source snapshot](../../source-snapshot.json) · [Specialist handoffs](../personas/README.md)
+[Specialist handoffs](../personas/README.md) · [Current capabilities](../../current-state.md)

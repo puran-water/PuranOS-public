@@ -402,7 +402,7 @@ Without these, multi-agent systems underperform single-agent baselines.
 PuranOS personas have explicit tool surfaces, defined domains, and structural
 boundaries enforced by OpenProject roles. The PE team has specialists because
 specialization is required by the problem, not because more agents is better.
-See [Persona Boundaries](../architecture/personas/README.md).
+See [Persona Boundaries](../../../architecture/personas/README.md).
 
 
 ---
@@ -438,7 +438,7 @@ PuranOS treats coordination as a state management problem.
   schema-first approaches outperform memory systems
 - [Coordination Substrate](../approach/coordination-substrate.md) -- How PuranOS
   applies these findings
-- [Persona Boundaries](../architecture/personas/README.md) -- How bounded agents
+- [Persona Boundaries](../../../architecture/personas/README.md) -- How bounded agents
   work in practice
 - [Skills as Expertise](../approach/skills-as-expertise.md) -- Procedural memory
   in practice

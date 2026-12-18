@@ -1,6 +1,6 @@
 # Industrial Standards Alignment
 
-> Reference essay retained from the earlier documentation. For the October 2026 implementation and access boundaries, see [current capability notes](../current-state.md). Historical counts, deployment examples and research claims here are not a live inventory.
+> Reference essay retained from the earlier documentation. For the October 2026 implementation and access boundaries, see [current capability notes](../../../current-state.md). Historical counts, deployment examples and research claims here are not a live inventory.
 
 ## Why this exists
 
@@ -99,7 +99,7 @@ generated JSON Schema files.
 
 ## How standards alignment connects to the ontology
 
-The three ontology sources (see [Ontology Layers](../architecture/ontology-layers/README.md))
+The three ontology sources (see [Ontology Layers](../../../architecture/ontology-layers/README.md))
 each relate to standards differently.
 
 **Enterprise OSS.** These tools bring their own schemas, which do not directly map to
@@ -229,4 +229,4 @@ follows every applicable design manual.
 
 - [Schema Over Memory](schema-over-memory.md) -- why schema'd state is the foundation
 - [Engineering Engines](engineering-engines.md) -- the engines that produce standards-aligned outputs
-- [Ontology Layers](../architecture/ontology-layers/README.md) -- how all three ontology sources map to the schema landscape
+- [Ontology Layers](../../../architecture/ontology-layers/README.md) -- how all three ontology sources map to the schema landscape

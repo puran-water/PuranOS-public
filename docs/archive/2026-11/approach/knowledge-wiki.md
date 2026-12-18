@@ -1,6 +1,6 @@
 # Knowledge Wiki for Unstructured Context
 
-> Reference essay retained from the earlier documentation. For the October 2026 implementation and access boundaries, see [current capability notes](../current-state.md). Historical counts, deployment examples and research claims here are not a live inventory.
+> Reference essay retained from the earlier documentation. For the October 2026 implementation and access boundaries, see [current capability notes](../../../current-state.md). Historical counts, deployment examples and research claims here are not a live inventory.
 
 ## Why this exists
 
@@ -371,5 +371,5 @@ agent sessions; the vault is a backend store for agents to read and write.
 
 - [Schema Over Memory](schema-over-memory.md) — why schema'd state handles canonical objects
 - [Coordination Substrate](coordination-substrate.md) — how OpenProject handles task state
-- [Architecture Overview](../architecture/README.md) — where the knowledge layer fits
-- [MCP Servers](../architecture/mcp-servers/README.md) — wiki-graph in the server listing
+- [Architecture Overview](../../../architecture/README.md) — where the knowledge layer fits
+- [MCP Servers](../../../architecture/mcp-servers/README.md) — wiki-graph in the server listing

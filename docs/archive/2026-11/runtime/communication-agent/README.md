@@ -169,4 +169,4 @@ It gives the system:
 - [Documentation Index](INDEX.md)
 - [Automation Architecture](AUTOMATION.md)
 - [Consolidation Notes](CONSOLIDATION.md)
-- [Agent Runtime Architecture](../../architecture/agent-runtime/README.md)
+- [Agent Runtime Architecture](../../../../architecture/agent-runtime/README.md)

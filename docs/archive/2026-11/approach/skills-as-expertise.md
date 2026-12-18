@@ -24,4 +24,4 @@ The production personas use the same principle for explanatory films. Coded geom
 
 Generated media can be useful for suitable assets, but it does not offer the same control over engineering geometry and continuity. A visually convincing animation remains an illustration unless explicitly supported as a representation of installed work.
 
-[Specialists](../architecture/personas/README.md) · [Current scope](../current-state.md)
+[Specialists](../../../architecture/personas/README.md) · [Current scope](../../../current-state.md)

@@ -1,46 +1,32 @@
 # PuranOS documentation
 
-> Current working-system guide: [proposal and BEP workflows](https://github.com/puran-water/PuranOS-public/blob/main/docs/workflows.md), [Studio](https://github.com/puran-water/PuranOS-public/blob/main/docs/studio.md), [specialist roles](https://github.com/puran-water/PuranOS-public/blob/main/docs/architecture/personas/README.md) and [public releases](https://github.com/puran-water/PuranOS-public/blob/main/docs/public-tools.md). Reference snapshots below retain their own scope and dates.
+Start with the [README](../README.md) for what the agent teams deliver, then the
+[current capability notes](current-state.md) for detail, standing and limits (reviewed December 18, 2026).
 
+## Working with Puran Water
 
-Reviewed October 19, 2026. Start with [current capability notes](current-state.md) and the [source snapshot](source-snapshot.json).
-
-## Customers and integrations
-
-- [Connect your LLM through MCP](integration/mcp.md)
+- [Ask us through your agent (public MCP intake)](integration/mcp.md)
 - [Deliverables for people and agents](integration/deliverables.md)
-- [Public schema catalog](https://puranwater.com/puranos/schemas/)
+- [Public schema catalog](https://puranwater.com/schemas/index.json)
+- [Public engineering tools](public-tools.md)
 
-## Current architecture
+## The work
+
+- [Workflows: from a client's basis to a front-end engineering package](workflows.md)
+- [Studio: reviewing the design in a browser](studio.md)
+- [Specialist roles](architecture/personas/README.md)
+
+## Architecture
 
 - [Overview](architecture/README.md)
-- [Specialists and handoffs](architecture/personas/README.md)
 - [MCP tools and access boundaries](architecture/mcp-servers/README.md)
 - [Identity and connected records](architecture/ontology-layers/README.md)
 - [Execution and recovery](architecture/agent-runtime/README.md)
 
-## Engineering approach
+## Reference
 
-- [Why the system is built this way](approach/README.md)
-- [Engineering computation](approach/engineering-engines.md)
-- [Skills and reviewed learning](approach/skills-as-expertise.md)
-- [Schema over memory](approach/schema-over-memory.md)
-- [Knowledge wiki](approach/knowledge-wiki.md)
-- [Project coordination](approach/coordination-substrate.md)
-- [Standards and conformance](approach/standards-and-conformance.md)
-
-## Supporting references
-
-The research essays and detailed server/runtime notes retain their original context. They are not a live deployment inventory; the current architecture and capability notes above govern the public description of today’s system.
-
-- [Research](research/README.md)
-- [OpenProject MCP](servers/openproject-mcp.md)
-- [GIS MCP](servers/gis-mcp.md)
-- [Hydraulic MCP](servers/hydraulic-mcp.md)
-- [Legal MCP](servers/legal-mcp.md)
-- [Runtime reference](runtime/communication-agent/INDEX.md)
-- [Provisioning principles](provisioning/README.md)
-- [Community](community/README.md)
-- [Contributing](../CONTRIBUTING.md) · [Security](../SECURITY.md)
-
-The [previous detailed documentation](https://github.com/puran-water/PuranOS-public/tree/d116d720454a8fb1d9fc8f5ff5787af9db16edec/docs) remains available as a versioned historical reference.
+- [GIS MCP](servers/gis-mcp.md) · [Hydraulic MCP](servers/hydraulic-mcp.md) · [Legal MCP](servers/legal-mcp.md)
+- [Water network design skill](skills/water-network-design.md)
+- [Community](community/README.md) · [Contributing](../CONTRIBUTING.md) · [Security](../SECURITY.md)
+- [Design notes as of November 2026](archive/2026-11/README.md): the engineering approach, research essays and
+  runtime notes from that review. Some tools they name have since been retired.

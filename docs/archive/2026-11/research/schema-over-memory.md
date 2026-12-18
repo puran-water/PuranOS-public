@@ -171,7 +171,7 @@ time — transfers more reliably across tasks.
 
 **Implication for PuranOS:** Skills are procedural memory. A skill for sizing an
 MLE bioreactor works across all MLE projects. Episodic memory of one specific
-MLE sizing may or may not transfer. See [Ontology Layers](../architecture/ontology-layers/README.md)
+MLE sizing may or may not transfer. See [Ontology Layers](../../../architecture/ontology-layers/README.md)
 for how skills, schemas, and session context compose.
 
 
@@ -408,5 +408,5 @@ research-settled.
 ## Further reading
 
 - [Schema Over Memory (Approach)](../approach/schema-over-memory.md) — The flagship thesis document
-- [Ontology Layers](../architecture/ontology-layers/README.md) — The three ontology sources in detail
+- [Ontology Layers](../../../architecture/ontology-layers/README.md) — The three ontology sources in detail
 - [Coordination and State](coordination-and-state.md) — Related research on agent coordination

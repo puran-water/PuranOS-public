@@ -1,14 +1,14 @@
-# Security Policy
+# Security policy
 
-PuranOS is built around the assumption that operational automation is only useful if it is also governable.
+PuranOS agents do engineering, send mail and file documents. That work is only useful if it is also governable.
 
-## Reporting A Vulnerability
+## Reporting a vulnerability
 
 Please report vulnerabilities privately through GitHub Security Advisories or another direct private channel to the maintainers. Do not open public issues for security-sensitive findings.
 
-## What This Repo Tries To Protect
+## What PuranOS protects
 
-The highest-risk surfaces in this monorepo are:
+The highest-risk surfaces in the PuranOS monorepo are:
 
 - OAuth and API credentials
 - inbound webhook secrets
@@ -16,7 +16,7 @@ The highest-risk surfaces in this monorepo are:
 - live infrastructure details
 - agent side effects such as outbound mail or task mutation
 
-## Tracked File Policy
+## Tracked file policy
 
 Tracked files should be safe to publish.
 
@@ -29,34 +29,34 @@ That means:
 
 Tracked `.example`, `.template`, and README files should act as documentation, not as a copy of a live environment.
 
-## Runtime Secret Management
+## Runtime secret management
 
 - Real `.env` files are untracked.
 - Tokens and OAuth artifacts are stored outside the repository or in ignored runtime locations.
 - Secret-bearing deployment values should be injected per environment, not committed.
 
-## Agent Runtime Security Model
+## Agent runtime security model
 
-### Persona Scoping
+### Role scoping
 
-Each persona has its own configuration and tool surface. That is the first boundary.
+Each specialist role has its own configuration and tool surface. That is the first boundary.
 
-### Tool-Level Enforcement
+### Tool-level enforcement
 
-For sensitive mutations, the runtime enforces policy where the tool executes. That matters because prompt-only restrictions are not sufficient for production automation.
+For sensitive mutations, the runtime enforces policy where the tool executes. Prompt-only restrictions are not enough for production automation.
 
-### Durable Audit Trails
+### Durable audit trails
 
 The communication and orchestration stack records execution attempts, state transitions, and side effects so actions can be reconstructed after the fact.
 
-## Infrastructure Hygiene
+## Infrastructure hygiene
 
 - Prefer internal origin routing for automated service-to-service traffic where appropriate.
 - Keep public ingress separate from internal control paths.
-- Provision OpenProject custom fields and outgoing webhooks from repo-owned manifests.
+- Nothing leaves without a provenance check: outbound mail, uploads and calculation PDFs are gated.
 - Review service templates before public release to ensure placeholders remain generic.
 
-## Release Checklist
+## Release checklist
 
 Before public release or open-sourcing selected parts of this repo:
 

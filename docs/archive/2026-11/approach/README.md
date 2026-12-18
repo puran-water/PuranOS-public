@@ -19,7 +19,7 @@ An agent can frame a calculation and prepare inputs. The engineering tool implem
 
 ## Deliver the information with the document
 
-Documents and spreadsheets are useful human interfaces. Structured records make those outputs usable in a customer’s subsequent workflows, including their own agents. See [deliverable integration](../integration/deliverables.md).
+Documents and spreadsheets are useful human interfaces. Structured records make those outputs usable in a customer’s subsequent workflows, including their own agents. See [deliverable integration](../../../integration/deliverables.md).
 
 ## Keep reviewed corrections available
 
@@ -29,4 +29,4 @@ Shared tools and skills retain improvements discovered through work. Changes are
 
 Instructions describe expected behavior. Deployment permissions, runtime policy and the actual tool implementation determine what can be accessed or changed. A software check passing is not engineering approval.
 
-The linked research and historical design essays provide background. The [current capability notes](../current-state.md) define the scope of the public description of today’s implementation.
+The linked research and historical design essays provide background. The [current capability notes](../../../current-state.md) define the scope of the public description of today’s implementation.

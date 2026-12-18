@@ -52,7 +52,7 @@ In the internal operational monorepo, the deployment model is expressed through 
 
 ## Internal deployment pattern
 
-The public documentation repository is not an installable PuranOS deployment. The following sequence describes an authorized internal implementation; standalone public MCP tools have their own [installation guides](../public-tools.md).
+The public documentation repository is not an installable PuranOS deployment. The following sequence describes an authorized internal implementation; standalone public MCP tools have their own [installation guides](../../../public-tools.md).
 
 1. Bootstrap host dependencies and the authorized implementation checkout.
 2. Render `.env` files from tracked templates with environment-specific values.
@@ -89,4 +89,4 @@ Before publishing docs or pushing public-facing branches:
 - confirm no secrets or live tokens appear in tracked files
 - confirm operational runbooks still match the current codebase
 
-See [SECURITY.md](../../SECURITY.md).
+See [SECURITY.md](../../../../SECURITY.md).

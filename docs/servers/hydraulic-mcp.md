@@ -63,4 +63,4 @@ The hand-off between the two servers is a JSON-serializable feature collection. 
 ## Cross-Reference
 
 - `gis-mcp` — the spatial-reasoning peer; see `docs/servers/gis-mcp.md`.
-- `engineering-engines.md` — the broader PuranOS perspective on first-class simulation infrastructure.
+- `docs/archive/2026-11/approach/engineering-engines.md`: the archived November 2026 note on simulation infrastructure.
