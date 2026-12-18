@@ -21,7 +21,7 @@ The packages do not include customer records, supplier pricing, internal project
 
 ## Other public repositories
 
-- [autocad-mcp](https://github.com/puran-water/autocad-mcp): AutoCAD and AutoCAD LT automation on Windows, plus a separate headless DXF backend. It accepts contributions.
+- [autocad-mcp](https://github.com/puran-water/autocad-mcp): AutoCAD LT 2024+ automation on Windows, plus a separate headless DXF backend. Full AutoCAD is supported since December 2026 and awaits its first field run. It accepts contributions.
 - [freecad-mcp](https://github.com/puran-water/freecad-mcp): a FreeCAD integration fork. It needs its add-on and runtime.
 - [pandid](https://github.com/puran-water/pandid): a process-drawing fork. Stream labels are supplied data, not a mass-balance calculation.
 - [quetzal](https://github.com/puran-water/quetzal): a FreeCAD workbench fork with its own installation and upstream requirements.

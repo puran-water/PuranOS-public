@@ -7,7 +7,7 @@ decision and authorizes every release.
 This repository describes what the agent teams do. The working system, client records and internal configuration
 are private. Selected engineering tools are public: see [Public engineering tools](#public-engineering-tools).
 
-![A whole biogas plant modelled in 3D from its drawings and records, orbiting](docs/assets/plant-model-orbit.gif)
+![A whole biogas plant modelled in 3D from its drawings and records](docs/assets/plant-model.jpg)
 
 *An operating biogas plant, modelled whole from its drawings and records. The same model carries the plant's
 digital twin.*
@@ -121,7 +121,7 @@ Agents build interactive explainers for the equipment we specify and produce fil
 | [corrosion-engineering-mcp](https://github.com/puran-water/corrosion-engineering-mcp) | Corrosion chemistry and model-specific screening with applicability limits. |
 | [qsdsan-engine-mcp](https://github.com/puran-water/qsdsan-engine-mcp) | Dynamic treatment-process simulation with numerical time series. |
 | [watertap-engine-mcp](https://github.com/puran-water/watertap-engine-mcp) | Steady-state WaterTAP, IDAES and Pyomo flowsheets with solver diagnostics. |
-| [autocad-mcp](https://github.com/puran-water/autocad-mcp) | AutoCAD and AutoCAD LT automation, plus a headless DXF backend. Contributions welcome. |
+| [autocad-mcp](https://github.com/puran-water/autocad-mcp) | AutoCAD LT 2024+ automation, full AutoCAD support awaiting its first field run, and a headless DXF backend. Contributions welcome. |
 
 The six engine servers' current public releases date from November 2026. Each README gives the install command,
 client configuration, known issues and licences. [Distribution and other public repositories](docs/public-tools.md).
