@@ -113,15 +113,15 @@ Agents build interactive explainers for the equipment we specify and produce fil
 
 ## Public engineering tools
 
-| Repository | Use it for |
-| --- | --- |
-| [fluids-mcp](https://github.com/puran-water/fluids-mcp) | Pipe flow, pipe and valve sizing, fluid properties and bounded sweeps. |
-| [heat-transfer-mcp](https://github.com/puran-water/heat-transfer-mcp) | Heat exchangers, air cooling, heat loss, insulation and thermal properties. |
-| [water-chemistry-mcp](https://github.com/puran-water/water-chemistry-mcp) | PHREEQC speciation, mixing, saturation and chemical-dosing screens. |
-| [corrosion-engineering-mcp](https://github.com/puran-water/corrosion-engineering-mcp) | Corrosion chemistry and model-specific screening with applicability limits. |
-| [qsdsan-engine-mcp](https://github.com/puran-water/qsdsan-engine-mcp) | Dynamic treatment-process simulation with numerical time series. |
-| [watertap-engine-mcp](https://github.com/puran-water/watertap-engine-mcp) | Steady-state WaterTAP, IDAES and Pyomo flowsheets with solver diagnostics. |
-| [autocad-mcp](https://github.com/puran-water/autocad-mcp) | AutoCAD LT 2024+ automation, full AutoCAD support awaiting its first field run, and a headless DXF backend. Contributions welcome. |
+| Repository | Use it for | Built on |
+| --- | --- | --- |
+| [fluids-mcp](https://github.com/puran-water/fluids-mcp) | Pipe flow, pipe and valve sizing, fluid properties and bounded sweeps. | [fluids](https://github.com/CalebBell/fluids) and [thermo](https://github.com/CalebBell/thermo) by [Caleb Bell](https://github.com/CalebBell); [CoolProp](https://github.com/CoolProp/CoolProp) |
+| [heat-transfer-mcp](https://github.com/puran-water/heat-transfer-mcp) | Heat exchangers, air cooling, heat loss, insulation and thermal properties. | [ht](https://github.com/CalebBell/ht), fluids, thermo and chemicals by [Caleb Bell](https://github.com/CalebBell); [CoolProp](https://github.com/CoolProp/CoolProp) |
+| [water-chemistry-mcp](https://github.com/puran-water/water-chemistry-mcp) | PHREEQC speciation, mixing, saturation and chemical-dosing screens. | [PHREEQC](https://www.usgs.gov/software/phreeqc-version-3) (USGS) through [PhreeqPython](https://github.com/Vitens/phreeqpython) (Vitens) |
+| [corrosion-engineering-mcp](https://github.com/puran-water/corrosion-engineering-mcp) | Corrosion chemistry and model-specific screening with applicability limits. | [U.S. Naval Research Laboratory corrosion models](https://github.com/USNavalResearchLaboratory/corrosion-modeling-applications), [norsokm506](https://github.com/dungnguyen2/norsokm506), PHREEQC |
+| [qsdsan-engine-mcp](https://github.com/puran-water/qsdsan-engine-mcp) | Dynamic treatment-process simulation with numerical time series. | [QSDsan](https://github.com/QSD-Group/QSDsan) (Quantitative Sustainable Design Group) and [BioSTEAM](https://github.com/BioSTEAMDevelopmentGroup/biosteam) |
+| [watertap-engine-mcp](https://github.com/puran-water/watertap-engine-mcp) | Steady-state WaterTAP, IDAES and Pyomo flowsheets with solver diagnostics. | [WaterTAP](https://github.com/watertap-org/watertap), [IDAES](https://github.com/IDAES/idaes-pse) and [Pyomo](https://github.com/Pyomo/pyomo) |
+| [autocad-mcp](https://github.com/puran-water/autocad-mcp) | AutoCAD LT 2024+ automation, full AutoCAD support awaiting its first field run, and a headless DXF backend. Contributions welcome. | Puran Water's own code; headless backend on [ezdxf](https://github.com/mozman/ezdxf) |
 
 The six engine servers were last updated from PuranOS on December 18, 2026. Each README gives the install command,
 client configuration, known issues and licences. [Distribution and other public repositories](docs/public-tools.md).
