@@ -14,9 +14,8 @@ digital twin.*
 
 ## Where it came from
 
-Our founder is a builder, owner and operator of plants first: co-owner of an EPC company, and part-owner and Technical
-Head of a developer that runs a biogas plant. PuranOS began, and continues to be iterated, as the agentic tools that
-work called for: bids to price, equipment to buy, a plant to keep running.
+Our founder is a builder, owner and operator of industrial wastewater and waste-to-value plants first. PuranOS began,
+and continues to be iterated, as the agentic tools that work called for.
 
 So on these pages *in use* means one thing: the tool has carried a real project deliverable or runs on a live plant.
 Anything short of that is marked.
@@ -69,8 +68,9 @@ would.
 
 ## Run it with a calibrated twin
 
-A live twin of an operating biomethane plant reads plant data every ten minutes. It flags abnormal conditions,
-diagnoses their likely causes and writes nightly and weekly reports. Operators ask what-if questions across every
+A live twin of an operating biomethane plant reads plant data every ten minutes. The plant is run by a developer our
+founder part-owns. The twin flags abnormal conditions, diagnoses their likely causes and writes nightly and weekly
+reports. Operators ask what-if questions across every
 lever within the plant's limits, and the optimiser finds the best reachable operating point.
 
 ![The twin's model of a two-stage gas membrane upgrading train, with its explanation of each stage](docs/assets/twin-membranes.jpg)
