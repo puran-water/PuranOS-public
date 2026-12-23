@@ -12,13 +12,23 @@ are private. Selected engineering tools are public: see [Public engineering tool
 *An operating biogas plant, modelled whole from its drawings and records. The same model carries the plant's
 digital twin.*
 
+## Where it came from
+
+Our founder is a builder, owner and operator of plants first: co-owner of an EPC company, and part-owner and Technical
+Head of a developer that runs a biogas plant. PuranOS began, and continues to be iterated, as the agentic tools that
+work called for: bids to price, equipment to buy, a plant to keep running.
+
+So on these pages *in use* means one thing: the tool has carried a real project deliverable or runs on a live plant.
+Anything short of that is marked.
+
 ## Across the asset's life
 
 | Stage | What the agents deliver | Standing |
 | --- | --- | --- |
 | Development | Tender go or no-go reviews with pre-bid queries. Third-party review of another engineer's design. | In use on real work |
-| Engineering | Whole-plant sizing and balance, design-option sweeps, proposals and priced offers, control philosophy packages, concrete tank design, concept-level stormwater studies. Front-end engineering packages and 3D plant models, so far for internal review. | In use on real work |
-| Engineering | Storm drain, grading and plant road design. Offline PLC verification. | Built and tested |
+| Engineering | Whole-plant sizing and balance, design-option sweeps, proposals and priced offers, control philosophy packages, concept-level stormwater studies. Front-end engineering packages and 3D plant models, so far for internal review. | In use on real work |
+| Engineering | Storm drain, grading and plant road design. Electrical single-line diagrams and studies. Offline PLC verification. | Built and tested |
+| Engineering | Liquid-retaining concrete tank design. | Being requalified |
 | Procurement | Process datasheets as the RFQ source. Ranked RFQ packages from the priced bill. | In use / built and tested |
 | Construction | Schedules with Monte Carlo finish dates on real vendor lead times, cash curves and 4D playback. | Built and tested |
 | Operations | A live, calibrated twin of an operating biomethane plant. What-if optimisation, root-cause investigations, expansion studies, onboarding an existing plant from its records. | In use on a live plant |
@@ -42,8 +52,8 @@ list and a calculation sheet. Identifiers masked.*
 
 Agents fit the plant to its site, produce layout and GA sheets, route piping with its take-off, and build a 3D model
 in which every item is sized from the vendor submittal on record. Civil agents find waterlogging from terrain data and
-size storage, drains, platforms and roads. Structural agents design liquid-retaining concrete tanks with their
-calculation reports and bar schedules.
+size storage, drains, platforms and roads. Structural agents draft liquid-retaining concrete tanks with their
+calculation reports and bar schedules; those checks are being requalified.
 
 ![A site plan, a 3D model of a water reuse plant and a cutaway of a containerised pilot plant](docs/assets/layout-to-3d.jpg)
 
@@ -98,7 +108,7 @@ Agents build interactive explainers for the equipment we specify and produce fil
 ## How the work compounds
 
 - Every owner decision becomes a house rule enforced in shared code. The next project inherits it.
-- A second model from a different vendor reviews every change before it lands.
+- A second model from a different vendor reviews engineering changes before they land.
 - A defect found on one project is fixed in shared code at once. A pinned project adopts the fix deliberately.
 - Operating data recalibrates the models, and the calibrated models design the next plant.
 

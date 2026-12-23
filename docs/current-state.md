@@ -1,6 +1,6 @@
 # Current capability notes
 
-Reviewed December 18, 2026 against the working monorepo. This replaces the November 7 review. Two standings are used:
+Reviewed December 22, 2026 against the working monorepo. This replaces the December 18 review. Two standings are used:
 
 - **In use**: used on a real project deliverable or a live plant.
 - **Built and tested**: working and tested, not yet used on a client deliverable.
@@ -28,7 +28,7 @@ release needs a licensed engineer's decision and authorization.
 | Root-cause investigations from plant data and drawings, confirmed by field trial. | In use | |
 | Expansion studies sized around equipment already bought and its measured behaviour. | In use | |
 | Onboarding an existing plant from its records: source register, recorded basis, extracted P&ID content, as-built block flow diagram. | In use (partial) | The acceptance check against past queries is partial. |
-| An operating knowledge store of reviewed incidents and facts. | Being built | |
+| An operating knowledge store of reviewed incidents and facts, updated nightly. | In use (internal) | Capture from mail is still in trial. |
 | Running the control program against modelled process physics before commissioning. | Being built | |
 
 ## Layout, 3D, civil and structural
@@ -42,7 +42,8 @@ release needs a licensed engineer's decision and authorization.
 | Cable tray and raceway routing from the cable schedule. | Built and tested | |
 | Site stormwater studies from contours, terrain models or survey points: waterlogging, retention and harvesting storage on the site map. | In use, concept level | Indicative, not a drainage design. |
 | LiDAR terrain, storm drain sizing, grading with cut-and-fill balance, plant roads and pavement, utility building coordination, construction QA traceability. | Built and tested | |
-| Liquid-retaining concrete tanks: analysis model, calculation report, bar schedule and quantities, with thermal, sloshing and raft checks. | In use (held package); built and tested (new checks) | |
+| Liquid-retaining concrete tanks: analysis model, calculation report, bar schedule and quantities, with thermal, sloshing and raft checks. | Being requalified | A December 2026 review found defects in the checks. Results are not quoted until the corrected designs hold on a finer mesh. |
+| Civil, structural and electrical design-code values for seven countries, held as cited data. | Built and tested | Unread, draft or superseded values are refused. |
 
 ## Control and electrical
 
@@ -51,11 +52,11 @@ release needs a licensed engineer's decision and authorization.
 | Control philosophy package from one control basis: narrative, I/O list, cause-and-effect matrix, alarm schedule, sequence charts, P&ID tag redlines. | In use | |
 | House library of control recipes for about fifty process families, each accepted on a real project. | In use | |
 | Control code built, linted, unit-tested and simulated offline on two independent toolchains and a soft PLC, exported to vendor formats. | Built and tested | No live PLC is touched. |
-| Control program written first, with every control document generated from it. | Being built | |
+| Control program written first, with every control document generated from it. | Built and tested | The first project package is in review. |
 | Legacy PLC audit for logic defects; translation into house code with an equivalence check. | In use (audit); built and tested (translation) | |
 | Programmer review of the control package by a second model from a different vendor. | In use | |
 | ISA-101-style HMI mock-up with a binding table for the integrator. | Built and tested | A mock-up, not a SCADA system. |
-| Electrical load list from the plant registry; cable sizing, voltage drop and fault level studies. | In use (load list); built and tested (studies) | Single-line diagram drawings are not produced. |
+| Electrical load list from the plant registry; single-line diagram, cable and motor control centre schedules, motor starting and fault level studies from one electrical basis. | In use (load list); built and tested (the rest) | Kept internal until the utility data, motor data and cable routes are confirmed. |
 
 ## Deliverables, procurement and construction
 

@@ -50,7 +50,7 @@ The proposal basis becomes coordinated engineering without being silently replac
 
 Agents write a client control philosophy package from one typed control basis and a recipe library. The package holds the narrative, I/O list, cause-and-effect matrix, alarm schedule, sequence charts and P&ID tag redlines. The recipes cover about fifty process families, each accepted on a real project.
 
-A second model from a different vendor reviews the package as a programmer would. Control code is built, linted, unit-tested and compiled on two independent toolchains, then simulated on a soft PLC, without touching a live controller. Agents also audit an existing plant's PLC exports for logic defects such as bypassed shutdowns. Generating every control document directly from the control program is being built.
+A second model from a different vendor reviews the package as a programmer would. Control code is built, linted, unit-tested and compiled on two independent toolchains, then simulated on a soft PLC, without touching a live controller. Agents also audit an existing plant's PLC exports for logic defects such as bypassed shutdowns. Every control document can also be generated directly from the control program; the first project package made that way is in review.
 
 ## Existing and operating plants
 
