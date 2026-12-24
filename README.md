@@ -47,6 +47,11 @@ priced offer and the front-end engineering package.
 *Sheets from real packages: a coordinated P&ID set, a block flow diagram, a process datasheet, a stream table, a line
 list and a calculation sheet. Identifiers masked.*
 
+![A hydraulic profile of a water reuse plant: tanks, water levels, pumps and the energy line through a membrane bioreactor and reverse osmosis](docs/assets/hydraulic-profile.png)
+
+*A hydraulic profile drawn from the plant's levels and pumped lines: water levels in blue, the energy line in red. A
+review drawing; levels marked P are proposed.*
+
 ## Put it on the site and in 3D
 
 Agents fit the plant to its site, produce layout and GA sheets, route piping with its take-off, and build a 3D model
@@ -58,6 +63,12 @@ calculation reports and bar schedules; those checks are being requalified.
 
 *From a site plan to 3D: a water reuse plant and a containerised pilot plant. Review models, not issued designs.*
 
+![A 3D model of a gas compression bay with its compressor, coolers, filters, vessels and routed piping](docs/assets/gas-bay-model.jpg)
+
+*One bay of a biogas plant expansion, modelled before it is built: low-pressure gas in blue, high-pressure gas in
+orange, each line routed from the P&ID. The existing plant and the membrane rack are left out. A review model, not an
+issued design.*
+
 ## Control it
 
 Agents write the client's control philosophy package from one control basis: narrative, I/O list, cause-and-effect
@@ -65,6 +76,15 @@ matrix, alarm schedule, sequence charts and P&ID tag redlines. A house library o
 real project, covers about fifty process families. Control code is built, unit-tested and simulated offline on two
 independent toolchains and a soft PLC. A second model from a different vendor reviews the package as a programmer
 would.
+
+## Plan the build
+
+Agents can turn an issued package into a construction schedule with Monte Carlo finish dates built on real vendor lead
+times, a cash curve and 4D playback. This is built and tested, not yet used on a client deliverable.
+
+![Two charts of simulated finish dates: a histogram by week and the chance of finishing by each month](docs/assets/finish-dates.png)
+
+*A finish date as a range, not a promise: 5,000 simulated schedules for one plant, in months after notice to proceed.*
 
 ## Run it with a calibrated twin
 
